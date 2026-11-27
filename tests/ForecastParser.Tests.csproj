@@ -7,5 +7,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\server\Infrastructure\IsItCrowded.Infrastructure.csproj" />
+    <ProjectReference Include="..\server\IsItCrowded.Api.csproj" />
   </ItemGroup>
 </Project>
