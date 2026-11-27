@@ -1,5 +1,7 @@
 using System.Text.Json;
 
+namespace IsItCrowded.Infrastructure;
+
 public static class ForecastParser
 {
     public static int?[]? ForDate(JsonElement analysis, DateOnly date)

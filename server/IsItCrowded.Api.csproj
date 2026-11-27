@@ -7,8 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />
-    <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="3.50.3" />
+    <Compile Remove="Domain\**\*.cs;Application\**\*.cs;Infrastructure\**\*.cs" />
+    <ProjectReference Include="Application\IsItCrowded.Application.csproj" />
+    <ProjectReference Include="Infrastructure\IsItCrowded.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

@@ -2,6 +2,12 @@ web/node_modules/
 web/dist/
 server/bin/
 server/obj/
+server/Domain/bin/
+server/Domain/obj/
+server/Application/bin/
+server/Application/obj/
+server/Infrastructure/bin/
+server/Infrastructure/obj/
 server/wwwroot/
 server/crowds.db*
 server/appsettings.Local.json

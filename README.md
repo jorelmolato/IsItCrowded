@@ -2,6 +2,17 @@
 
 A local MVP for exploring Nuvali, checking typical venue busyness, contributing reports, and building a simple itinerary. It does **not** measure area density or live headcounts.
 
+## Backend architecture
+
+The backend uses four projects with dependencies pointing inward:
+
+- `server\Domain`: place, forecast, and report models.
+- `server\Application`: use cases and interfaces for place, forecast, and report data.
+- `server\Infrastructure`: Google Places and BestTime integrations, demo data, and the SQLite report repository.
+- `server` (API): HTTP validation, endpoints, middleware, and dependency injection.
+
+The API references Application and Infrastructure; Infrastructure implements Application interfaces and references Application; Application references Domain. The existing database and API endpoints remain unchanged.
+
 ## Run locally
 
 Requires .NET SDK 10 and Node.js 20.19+ or 22.12+.
